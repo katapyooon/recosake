@@ -1,0 +1,44 @@
+# ---- Go ----
+# バイナリ
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# go test -c で生成されるテストバイナリ
+*.test
+
+# カバレッジ・プロファイル
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Go workspace
+go.work
+go.work.sum
+
+# ---- ビルド成果物 ----
+/bin/
+/dist/
+/tmp/
+
+# ---- 環境変数・秘密情報 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- ログ・ローカルDB ----
+*.log
+*.sqlite3
+*.db
+
+# ---- エディタ / OS ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
