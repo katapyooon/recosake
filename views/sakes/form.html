@@ -1,0 +1,14 @@
+{{/* 登録と編集で共通の入力欄 */}}
+{{define "sakes/form"}}
+  <input type="hidden" name="_csrf" value="{{.CSRF}}">
+  <p>
+    <label for="name">名前</label>
+    <input id="name" name="name" value="{{.Sake.Name}}" required maxlength="100">
+  </p>
+  {{with .Errors.Name}}<p class="error">{{.}}</p>{{end}}
+  <p>
+    <label for="description">説明</label>
+    <textarea id="description" name="description" rows="6">{{.Sake.Description}}</textarea>
+  </p>
+  {{with .Errors.Description}}<p class="error">{{.}}</p>{{end}}
+{{end}}

@@ -1,0 +1,11 @@
+{{define "sakes/show"}}{{template "header" .Sake.Name}}
+<p class="text">{{.Sake.Description}}</p>
+<p>
+  <a href="/sakes/{{.Sake.ID}}/edit">編集</a>
+  <a href="/sakes">一覧へ戻る</a>
+</p>
+<form method="post" action="/sakes/{{.Sake.ID}}/delete" onsubmit="return confirm('削除しますか？')">
+  <input type="hidden" name="_csrf" value="{{.CSRF}}">
+  <button type="submit">削除</button>
+</form>
+{{template "footer"}}{{end}}

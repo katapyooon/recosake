@@ -1,0 +1,26 @@
+{{/* 各ページは header と footer で本文を挟む。header にはページタイトルを渡す */}}
+{{define "header"}}<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{.}} | recosake</title>
+  <style>
+    body { max-width: 720px; margin: 2rem auto; padding: 0 1rem; font-family: sans-serif; line-height: 1.6; }
+    label { display: block; }
+    input, textarea { box-sizing: border-box; width: 100%; padding: .4rem; font: inherit; }
+    .error { margin: 0; color: #b00020; }
+    .text { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header><a href="/sakes">recosake</a></header>
+  <main>
+    <h1>{{.}}</h1>
+{{end}}
+
+{{define "footer"}}
+  </main>
+</body>
+</html>
+{{end}}
