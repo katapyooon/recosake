@@ -1,0 +1,7 @@
+{{define "sakes/new"}}{{template "header" "日本酒の登録"}}
+<form method="post" action="/sakes">
+  {{template "sakes/form" .}}
+  <button type="submit">登録</button>
+</form>
+<p><a href="/sakes">一覧へ戻る</a></p>
+{{template "footer"}}{{end}}

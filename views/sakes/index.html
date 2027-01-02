@@ -1,0 +1,12 @@
+{{define "sakes/index"}}{{template "header" "日本酒一覧"}}
+<p><a href="/sakes/new">新規登録</a></p>
+{{if .Sakes}}
+<ul>
+  {{range .Sakes}}
+  <li><a href="/sakes/{{.ID}}">{{.Name}}</a></li>
+  {{end}}
+</ul>
+{{else}}
+<p>まだ登録されていません。</p>
+{{end}}
+{{template "footer"}}{{end}}
